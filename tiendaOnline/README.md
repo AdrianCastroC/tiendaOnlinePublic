@@ -14,13 +14,13 @@
 2. **Clonar el repositorio:**
    - Usa el siguiente comando para clonar el repositorio:
      ```bash
-     git clone git clone https://github.com/AdrianCastroC/tiendaOnlinePublic.git
+     git clone https://github.com/AdrianCastroC/tiendaOnlinePublic.git
      ```
 
 3. **Acceder a la carpeta de la aplicación:**
    - Entra en la carpeta de la aplicación con:
      ```bash
-     cd tiendaOnline
+     cd tiendaOnlinePublic/tiendaOnline
      ```
 
 4. **Verificar la versión de PHP:**
@@ -132,4 +132,4 @@
 
 > - [Laravel Documentation](https://laravel.com/docs) – Documentación oficial de Laravel.
 > - [Tailwind CSS](https://tailwindcss.com/) – Framework de CSS utilizado para el diseño de la interfaz.
-> - [GitHub Repository](https://github.com/usuario/mi-proyecto) – Enlace al repositorio donde puedes ver y contribuir al código.
+> - [GitHub Repository](https://github.com/AdrianCastroC/tiendaOnlinePublic) – Enlace al repositorio donde puedes ver y contribuir al código.
