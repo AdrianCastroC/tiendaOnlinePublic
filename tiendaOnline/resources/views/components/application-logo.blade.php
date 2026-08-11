@@ -1,0 +1,1 @@
+<img src="{{ asset('images/Imagotipo.svg') }}" alt="Imagotipo" class="size-1/5 m-auto"/>

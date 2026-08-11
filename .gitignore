@@ -1,0 +1,24 @@
+# Laravel / general
+.env
+.env.*
+!.env.example
+tiendaOnline/.env
+!tiendaOnline/.env.example
+tiendaOnline/storage/*.key
+tiendaOnline/storage/logs/
+tiendaOnline/storage/framework/cache/
+tiendaOnline/storage/framework/sessions/
+tiendaOnline/storage/framework/views/
+
+# Dependencies
+tiendaOnline/vendor/
+tiendaOnline/node_modules/
+
+# Build / cache
+tiendaOnline/bootstrap/cache/*.php
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
